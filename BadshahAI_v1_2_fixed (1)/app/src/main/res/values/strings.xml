@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">BADSHAH AI</string>
+    <string name="a11y_desc">WhatsApp message turant bhejne ke liye (sirf WhatsApp ka Send button dabata hai) aur phone lock fallback ke liye. Ye sirf WhatsApp window par chalta hai, kuch save ya record nahi karta.</string>
+</resources>
